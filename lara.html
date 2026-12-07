@@ -1,0 +1,1235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LARA Fashion Boutique | Elegance in Every Thread</title>
+<meta name="description" content="Discover elegant fashion at LARA Fashion Boutique, Saidapet, Chennai. Explore our collections and contact us on WhatsApp.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --wine: #70263b;
+  --wine-dark: #421725;
+  --gold: #bd9860;
+  --cream: #faf7f1;
+  --white: #fff;
+  --ink: #282321;
+  --muted: #827a75;
+  --line: #e9e0d8;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'DM Sans', Arial, sans-serif;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+html { scroll-behavior:smooth; }
+
+body {
+  background:var(--cream);
+  color:var(--ink);
+  font-family:var(--sans);
+  line-height:1.6;
+}
+
+a { color:inherit; text-decoration:none; }
+button { font:inherit; cursor:pointer; }
+img { display:block; width:100%; object-fit:cover; }
+
+.announcement {
+  background:var(--wine-dark);
+  color:#f8e8d3;
+  text-align:center;
+  padding:9px 12px;
+  font-size:10px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+header {
+  background:rgba(250,247,241,.97);
+  position:sticky;
+  top:0;
+  z-index:20;
+  border-bottom:1px solid var(--line);
+}
+
+.navbar {
+  max-width:1250px;
+  margin:auto;
+  padding:15px 5%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  min-width:190px;
+}
+
+.brand-mark {
+  width:45px;
+  height:45px;
+  border:1px solid var(--gold);
+  color:var(--wine);
+  display:grid;
+  place-items:center;
+  font-family:var(--serif);
+  font-size:25px;
+  font-style:italic;
+  position:relative;
+}
+
+.brand-mark:after {
+  content:"";
+  position:absolute;
+  inset:4px;
+  border:1px solid rgba(189,152,96,.45);
+}
+
+.brand-name {
+  font-family:var(--serif);
+  font-size:29px;
+  line-height:1;
+  letter-spacing:3px;
+  color:var(--wine);
+}
+
+.brand-sub {
+  display:block;
+  font-size:8px;
+  letter-spacing:3px;
+  margin-top:5px;
+  color:var(--muted);
+}
+
+.nav-links {
+  display:flex;
+  gap:29px;
+  align-items:center;
+  list-style:none;
+}
+
+.nav-links a {
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:1.3px;
+  transition:.25s;
+}
+
+.nav-links a:hover { color:var(--wine); }
+
+.nav-actions {
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.bag-button {
+  border:1px solid var(--gold);
+  color:var(--wine);
+  background:transparent;
+  padding:9px 15px;
+  font-size:11px;
+  letter-spacing:1px;
+}
+
+.bag-count {
+  background:var(--wine);
+  color:white;
+  padding:2px 6px;
+  border-radius:50%;
+  margin-left:5px;
+}
+
+.menu-toggle {
+  display:none;
+  border:0;
+  background:none;
+  color:var(--wine);
+  font-size:25px;
+}
+
+.hero {
+  min-height:610px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  background:#eee4dc;
+}
+
+.hero-content {
+  padding:90px 10% 80px 13%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:flex-start;
+}
+
+.eyebrow {
+  font-size:10px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  color:var(--wine);
+  font-weight:700;
+}
+
+.hero h1 {
+  font-family:var(--serif);
+  font-weight:400;
+  font-size:clamp(58px,7vw,96px);
+  line-height:.92;
+  color:var(--wine-dark);
+  margin:24px 0;
+}
+
+.hero h1 em { color:var(--gold); }
+
+.hero p {
+  max-width:410px;
+  color:#6e625e;
+  font-size:14px;
+  line-height:2;
+  margin-bottom:30px;
+}
+
+.primary-button {
+  display:inline-block;
+  background:var(--wine);
+  color:white;
+  padding:15px 28px;
+  border:1px solid var(--wine);
+  font-size:10px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  transition:.3s;
+}
+
+.primary-button:hover {
+  background:var(--wine-dark);
+  transform:translateY(-2px);
+}
+
+.hero-image {
+  min-height:610px;
+  position:relative;
+  background:#d8c4b8;
+  overflow:hidden;
+}
+
+.hero-image img { height:100%; min-height:610px; }
+
+.image-fallback {
+  background:linear-gradient(145deg,#d9c2b6,#8d5860,#40212d);
+}
+
+.hero-image:after {
+  content:"LARA  •  FASHION";
+  position:absolute;
+  bottom:28px;
+  right:28px;
+  color:white;
+  font-family:var(--serif);
+  font-size:17px;
+  letter-spacing:4px;
+  text-shadow:0 2px 10px #333;
+}
+
+.hero-image img:not([src]) { display:none; }
+
+.section {
+  max-width:1200px;
+  margin:auto;
+  padding:85px 5%;
+}
+
+.section-heading {
+  text-align:center;
+  margin-bottom:42px;
+}
+
+.section-heading .eyebrow { margin-bottom:10px; }
+
+.section-heading h2 {
+  font-family:var(--serif);
+  font-size:clamp(38px,5vw,57px);
+  font-weight:500;
+  color:var(--wine-dark);
+  line-height:1.1;
+}
+
+.section-heading p {
+  font-size:12px;
+  color:var(--muted);
+  margin-top:12px;
+}
+
+.categories {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+
+.category-card {
+  position:relative;
+  overflow:hidden;
+  background:#e8d8d0;
+  min-height:300px;
+}
+
+.category-card img {
+  height:300px;
+  transition:transform .6s;
+}
+
+.category-card:hover img { transform:scale(1.06); }
+
+.category-card:after {
+  content:"";
+  position:absolute;
+  inset:40% 0 0;
+  background:linear-gradient(transparent,rgba(38,18,24,.75));
+}
+
+.category-title {
+  position:absolute;
+  bottom:20px;
+  left:18px;
+  z-index:2;
+  color:white;
+  font-family:var(--serif);
+  font-size:27px;
+}
+
+.collection-section { background:#f1ebe3; }
+
+.collection-tools {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:15px;
+  margin-bottom:30px;
+}
+
+.filters {
+  display:flex;
+  gap:9px;
+  flex-wrap:wrap;
+}
+
+.filter-btn {
+  border:1px solid #d8c9bd;
+  background:transparent;
+  padding:9px 16px;
+  color:#554b46;
+  font-size:10px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background:var(--wine);
+  color:white;
+  border-color:var(--wine);
+}
+
+.search-box {
+  padding:11px 14px;
+  width:210px;
+  border:1px solid #d8c9bd;
+  background:white;
+  outline:none;
+  font:12px var(--sans);
+}
+
+.products {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.product-card {
+  background:white;
+  border:1px solid #eee6df;
+  overflow:hidden;
+}
+
+.product-image {
+  height:370px;
+  background:linear-gradient(145deg,#e9d9d1,#a87979);
+  position:relative;
+  overflow:hidden;
+}
+
+.product-image img {
+  height:100%;
+  transition:transform .5s;
+}
+
+.product-card:hover .product-image img { transform:scale(1.05); }
+
+.product-info { padding:20px; }
+
+.product-category {
+  color:var(--gold);
+  font-size:9px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+.product-info h3 {
+  font-family:var(--serif);
+  font-size:25px;
+  font-weight:500;
+  margin:5px 0 12px;
+}
+
+.product-bottom {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+}
+
+.product-price {
+  color:var(--muted);
+  font-size:11px;
+}
+
+.add-button {
+  background:transparent;
+  border:1px solid var(--wine);
+  color:var(--wine);
+  padding:9px 12px;
+  font-size:9px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.add-button:hover {
+  background:var(--wine);
+  color:white;
+}
+
+.no-products {
+  grid-column:1/-1;
+  text-align:center;
+  padding:35px;
+  color:var(--muted);
+}
+
+.story {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:65px;
+  align-items:center;
+}
+
+.story-image {
+  height:480px;
+  background:linear-gradient(145deg,#c9a99a,#71424b);
+  overflow:hidden;
+}
+
+.story-image img { height:100%; }
+
+.story-copy h2 {
+  font-family:var(--serif);
+  font-size:57px;
+  line-height:1;
+  font-weight:500;
+  color:var(--wine-dark);
+  margin:17px 0 22px;
+}
+
+.story-copy p {
+  font-size:13px;
+  line-height:2.1;
+  color:var(--muted);
+  margin-bottom:18px;
+}
+
+.values {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  background:var(--wine-dark);
+  color:white;
+  padding:48px 6%;
+  text-align:center;
+  gap:25px;
+}
+
+.value-item { padding:10px; }
+
+.value-icon {
+  color:var(--gold);
+  font-size:25px;
+  margin-bottom:10px;
+}
+
+.value-item h3 {
+  font-family:var(--serif);
+  font-size:25px;
+  font-weight:500;
+}
+
+.value-item p {
+  font-size:11px;
+  color:#d6c5c1;
+  margin-top:7px;
+}
+
+.contact-section {
+  background:#eee5dc;
+  padding:85px 5%;
+}
+
+.contact-inner {
+  max-width:1100px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:55px;
+}
+
+.contact-copy h2 {
+  font-family:var(--serif);
+  font-size:55px;
+  line-height:1;
+  color:var(--wine-dark);
+  margin:15px 0 20px;
+}
+
+.contact-copy p {
+  color:var(--muted);
+  font-size:13px;
+  line-height:2;
+}
+
+.contact-details {
+  margin-top:28px;
+  display:grid;
+  gap:18px;
+}
+
+.detail {
+  display:flex;
+  gap:14px;
+  align-items:flex-start;
+}
+
+.detail-icon {
+  color:var(--gold);
+  font-size:20px;
+}
+
+.detail strong {
+  display:block;
+  font-size:11px;
+  letter-spacing:1px;
+  margin-bottom:3px;
+}
+
+.detail span {
+  font-size:13px;
+  color:var(--muted);
+}
+
+.contact-card {
+  background:var(--cream);
+  padding:35px;
+  border:1px solid var(--line);
+}
+
+.contact-card h3 {
+  font-family:var(--serif);
+  font-size:34px;
+  font-weight:500;
+  color:var(--wine);
+  margin-bottom:10px;
+}
+
+.contact-card p {
+  color:var(--muted);
+  font-size:12px;
+  margin-bottom:25px;
+}
+
+.contact-card a {
+  display:block;
+  text-align:center;
+  padding:14px;
+  margin-top:12px;
+  font-size:10px;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+}
+
+.whatsapp-link {
+  background:#287c55;
+  color:white;
+}
+
+.call-link {
+  border:1px solid var(--wine);
+  color:var(--wine);
+}
+
+footer {
+  background:#28161d;
+  color:white;
+  padding:55px 5% 22px;
+}
+
+.footer-inner {
+  max-width:1150px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr;
+  gap:40px;
+  padding-bottom:40px;
+}
+
+.footer-brand {
+  font-family:var(--serif);
+  font-size:39px;
+  letter-spacing:4px;
+  color:#e4c18e;
+}
+
+.footer-inner p {
+  color:#c6b8b5;
+  font-size:11px;
+  line-height:2;
+  margin-top:12px;
+  max-width:330px;
+}
+
+.footer-inner h4 {
+  color:#e4c18e;
+  font-size:10px;
+  letter-spacing:2px;
+  margin-bottom:15px;
+}
+
+.footer-inner ul { list-style:none; }
+
+.footer-inner li {
+  color:#c6b8b5;
+  font-size:11px;
+  margin:9px 0;
+}
+
+.copyright {
+  border-top:1px solid #4a343c;
+  padding-top:18px;
+  text-align:center;
+  color:#a99898;
+  font-size:10px;
+}
+
+.floating-whatsapp {
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  z-index:30;
+  background:#218c59;
+  color:white;
+  border-radius:40px;
+  padding:13px 18px;
+  font-size:11px;
+  box-shadow:0 5px 20px #0002;
+}
+
+.cart-panel {
+  position:fixed;
+  right:-420px;
+  top:0;
+  height:100%;
+  width:min(390px,100%);
+  background:white;
+  z-index:50;
+  box-shadow:-10px 0 35px #0002;
+  padding:25px;
+  transition:right .3s;
+  overflow:auto;
+}
+
+.cart-panel.open { right:0; }
+
+.cart-head {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid var(--line);
+  padding-bottom:17px;
+}
+
+.cart-head h2 {
+  font-family:var(--serif);
+  font-size:31px;
+  color:var(--wine);
+}
+
+.close-cart {
+  border:0;
+  background:none;
+  font-size:25px;
+}
+
+.cart-items { padding:20px 0; }
+
+.cart-item {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  border-bottom:1px solid var(--line);
+  padding:12px 0;
+  font-size:12px;
+}
+
+.remove-item {
+  border:0;
+  background:none;
+  color:var(--wine);
+  font-size:11px;
+}
+
+.cart-empty {
+  color:var(--muted);
+  font-size:13px;
+  padding:25px 0;
+}
+
+.cart-checkout {
+  width:100%;
+  border:0;
+  background:#287c55;
+  color:white;
+  padding:15px;
+  font-size:11px;
+  letter-spacing:1px;
+}
+
+@media(max-width:850px) {
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:76px;
+    left:0;
+    right:0;
+    background:var(--cream);
+    padding:25px;
+    flex-direction:column;
+    align-items:flex-start;
+    border-bottom:1px solid var(--line);
+  }
+  .nav-links.show { display:flex; }
+  .menu-toggle { display:block; }
+  .hero { grid-template-columns:1fr; }
+  .hero-content { padding:75px 8%; }
+  .hero-image, .hero-image img { min-height:440px; height:440px; }
+  .categories { grid-template-columns:repeat(2,1fr); }
+  .products { grid-template-columns:repeat(2,1fr); }
+  .story { gap:30px; }
+  .footer-inner { grid-template-columns:1fr 1fr; }
+}
+
+@media(max-width:560px) {
+  .navbar { padding:12px 5%; }
+  .brand-name { font-size:24px; }
+  .brand-mark { width:39px; height:39px; }
+  .brand { min-width:0; }
+  .nav-actions { gap:10px; }
+  .bag-button { padding:8px; }
+  .hero { min-height:auto; }
+  .hero-content { padding:65px 7%; }
+  .hero h1 { font-size:66px; }
+  .hero-image, .hero-image img { min-height:390px; height:390px; }
+  .section { padding:65px 5%; }
+  .categories { gap:10px; }
+  .category-card, .category-card img { min-height:220px; height:220px; }
+  .category-title { font-size:22px; }
+  .collection-tools { align-items:flex-start; }
+  .search-box { width:100%; }
+  .products { grid-template-columns:1fr 1fr; gap:11px; }
+  .product-image { height:235px; }
+  .product-info { padding:12px; }
+  .product-info h3 { font-size:20px; }
+  .product-bottom { align-items:flex-start; flex-direction:column; }
+  .add-button { width:100%; }
+  .story { grid-template-columns:1fr; }
+  .story-image { height:350px; }
+  .story-copy h2 { font-size:48px; }
+  .values { grid-template-columns:1fr; gap:15px; padding:35px 8%; }
+  .contact-inner { grid-template-columns:1fr; gap:30px; }
+  .contact-copy h2 { font-size:47px; }
+  .contact-card { padding:25px; }
+  .footer-inner { grid-template-columns:1fr 1fr; gap:25px; }
+  .footer-inner > div:first-child { grid-column:1/-1; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="announcement">
+  A LITTLE ELEGANCE, A LOT OF STYLE — WELCOME TO LARA
+</div>
+
+<header>
+  <nav class="navbar">
+    <a class="brand" href="#home" aria-label="Lara Fashion Boutique home">
+      <div class="brand-mark">LF</div>
+      <div>
+        <div class="brand-name">LARA</div>
+        <span class="brand-sub">FASHION BOUTIQUE</span>
+      </div>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#categories">Collections</a></li>
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#about">Our Story</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="bag-button" onclick="toggleCart()">
+        BAG <span class="bag-count" id="bagCount">0</span>
+      </button>
+      <button class="menu-toggle" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="eyebrow">THE ART OF DRESSING BEAUTIFULLY</span>
+    <h1>Style that<br>feels <em>like you.</em></h1>
+    <p>
+      Discover timeless elegance, beautiful details and
+      thoughtfully selected fashion at LARA Fashion Boutique.
+      Find a look that celebrates your individuality.
+    </p>
+    <a class="primary-button" href="#shop">Explore the collection &nbsp; →</a>
+  </div>
+
+  <div class="hero-image">
+    <img
+      src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1100&q=85"
+      alt="Elegant traditional fashion"
+      onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+  </div>
+</section>
+
+<section class="section" id="categories">
+  <div class="section-heading">
+    <div class="eyebrow">CURATED FOR YOU</div>
+    <h2>Explore Our Collections</h2>
+    <p>Beautiful styles for every mood and every moment.</p>
+  </div>
+
+  <div class="categories">
+    <a class="category-card" href="#shop" onclick="setFilter('Sarees')">
+      <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=650&q=80"
+        alt="Saree collection"
+        onerror="this.style.display='none';this.parentElement.style.background='#8c5964'">
+      <span class="category-title">Sarees</span>
+    </a>
+
+    <a class="category-card" href="#shop" onclick="setFilter('Kurtis')">
+      <img src="image/kurti.png"
+        alt="Kurti collection"
+        onerror="this.style.display='none';this.parentElement.style.background='#b58a80'">
+      <span class="category-title">Kurtis</span>
+    </a>
+
+    <a class="category-card" href="#shop" onclick="setFilter('Dresses')">
+      <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=650&q=80"
+        alt="Dress collection"
+        onerror="this.style.display='none';this.parentElement.style.background='#a77b71'">
+      <span class="category-title">Dresses</span>
+    </a>
+
+    <a class="category-card" href="#shop" onclick="setFilter('Western Wear')">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=650&q=80"
+        alt="Western wear collection"
+        onerror="this.style.display='none';this.parentElement.style.background='#76515c'">
+      <span class="category-title">Western Wear</span>
+    </a>
+  </div>
+</section>
+
+<section class="collection-section" id="shop">
+  <div class="section">
+    <div class="section-heading">
+      <div class="eyebrow">THE LARA EDIT</div>
+      <h2>Discover Your Style</h2>
+      <p>Browse our featured collection and enquire about your favourites.</p>
+    </div>
+
+    <div class="collection-tools">
+      <div class="filters">
+        <button class="filter-btn active" onclick="setFilter('All',this)">All</button>
+        <button class="filter-btn" onclick="setFilter('Sarees',this)">Sarees</button>
+        <button class="filter-btn" onclick="setFilter('Kurtis',this)">Kurtis</button>
+        <button class="filter-btn" onclick="setFilter('Dresses',this)">Dresses</button>
+        <button class="filter-btn" onclick="setFilter('Western Wear',this)">Western</button>
+      </div>
+      <input class="search-box" id="searchInput" type="search"
+        placeholder="Search collections..." oninput="renderProducts()">
+    </div>
+
+    <div class="products" id="productGrid"></div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="story">
+    <div class="story-image">
+      <img src="image/kurti2.png"
+        alt="Fashion editorial"
+        onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(145deg,#d3b8a8,#70404d)'">
+    </div>
+    <div class="story-copy">
+      <div class="eyebrow">A NOTE FROM LARA</div>
+      <h2>Fashion is personal. Make it yours.</h2>
+      <p>
+        At LARA Fashion Boutique, we believe that what you wear
+        should make you feel confident, comfortable and beautiful.
+      </p>
+      <p>
+        Our boutique brings together a love for style, thoughtful
+        details and fashion that lets your personality shine.
+        Discover your next favourite look with LARA.
+      </p>
+      <a href="#contact" class="primary-button">Get in touch</a>
+    </div>
+  </div>
+</section>
+
+<section class="values">
+  <div class="value-item">
+    <div class="value-icon">✧</div>
+    <h3>Thoughtful Style</h3>
+    <p>Fashion choices with elegance and personality.</p>
+  </div>
+  <div class="value-item">
+    <div class="value-icon">◇</div>
+    <h3>Beautiful Details</h3>
+    <p>Discover styles that make every moment special.</p>
+  </div>
+  <div class="value-item">
+    <div class="value-icon">♡</div>
+    <h3>Personal Attention</h3>
+    <p>Connect with us for collection enquiries.</p>
+  </div>
+</section>
+
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
+    <div class="contact-copy">
+      <div class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</div>
+      <h2>Let's find your perfect style.</h2>
+      <p>
+        Have a question about our collections?
+        Contact LARA Fashion Boutique. We would be happy to help.
+      </p>
+
+      <div class="contact-details">
+        <div class="detail">
+          <div class="detail-icon">⌖</div>
+          <div>
+            <strong>VISIT OUR BOUTIQUE</strong>
+            <span>Saidapet, Chennai, Tamil Nadu, India</span>
+          </div>
+        </div>
+        <div class="detail">
+          <div class="detail-icon">☎</div>
+          <div>
+            <strong>CALL US</strong>
+            <span>+91 98767 99431</span>
+          </div>
+        </div>
+        <div class="detail">
+          <div class="detail-icon">◷</div>
+          <div>
+            <strong>COLLECTION ENQUIRIES</strong>
+            <span>Reach us directly through WhatsApp.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-card">
+      <h3>Connect with LARA</h3>
+      <p>We are just a message away. Ask us about our collections and availability.</p>
+      <a class="whatsapp-link" href="https://wa.me/919876799431?text=Hello%20LARA%20Fashion%20Boutique!%20I%20would%20like%20to%20know%20about%20your%20collections." target="_blank" rel="noopener">
+        Chat on WhatsApp
+      </a>
+      <a class="call-link" href="tel:+919876799431">Call the boutique</a>
+      <a class="call-link" href="https://www.google.com/maps/search/?api=1&query=Saidapet+Chennai+Tamil+Nadu+India" target="_blank" rel="noopener">
+        Find us on Google Maps
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">LARA</div>
+      <div style="font-size:9px;letter-spacing:3px;color:#e4c18e">FASHION BOUTIQUE</div>
+      <p>Elegance in every thread. Discover your style with LARA Fashion Boutique, Saidapet, Chennai.</p>
+    </div>
+    <div>
+      <h4>EXPLORE</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#categories">Collections</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#about">Our Story</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>CONTACT</h4>
+      <ul>
+        <li>Saidapet, Chennai</li>
+        <li>+91 98767 99431</li>
+        <li><a href="https://wa.me/919876799431">WhatsApp us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    © <span id="year"></span> LARA FASHION BOUTIQUE. ALL RIGHTS RESERVED.
+  </div>
+</footer>
+
+<a class="floating-whatsapp"
+ href="https://wa.me/919876799431?text=Hello%20LARA%20Fashion%20Boutique!"
+ target="_blank" rel="noopener">WhatsApp ↗</a>
+
+<aside class="cart-panel" id="cartPanel">
+  <div class="cart-head">
+    <h2>Your Selection</h2>
+    <button class="close-cart" onclick="toggleCart()" aria-label="Close bag">×</button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <p class="cart-empty">Your selection is empty. Explore our collections!</p>
+  </div>
+  <button class="cart-checkout" onclick="checkout()">SEND ENQUIRY ON WHATSAPP</button>
+</aside>
+
+<script>
+const products = [
+  {
+    name:"Classic Ethnic Saree",
+    category:"Sarees",
+    image:"https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=700&q=80"
+  },
+  {
+    name:"Elegant Traditional Look",
+    category:"Sarees",
+    image:"https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=700&q=80"
+  },
+  {
+    name:"Everyday Kurti Style",
+    category:"Kurtis",
+    image:"image/kurti2.png"
+  },
+  {
+    name:"Modern Casual Dress",
+    category:"Dresses",
+    image:"https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=80"
+  },
+  {
+    name:"Contemporary Fashion",
+    category:"Western Wear",
+    image:"https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80"
+  },
+  {
+    name:"Chic Occasion Wear",
+    category:"Dresses",
+    image:"https://images.unsplash.com/photo-1566206091558-7f218b696731?auto=format&fit=crop&w=700&q=80"
+  }
+];
+
+let activeFilter = "All";
+let cart = [];
+
+function renderProducts() {
+  const grid = document.getElementById("productGrid");
+  const query = document.getElementById("searchInput").value.toLowerCase();
+
+  const filtered = products.filter(product => {
+    const categoryMatch = activeFilter === "All" || product.category === activeFilter;
+    const searchMatch = product.name.toLowerCase().includes(query) ||
+                        product.category.toLowerCase().includes(query);
+    return categoryMatch && searchMatch;
+  });
+
+  grid.innerHTML = "";
+
+  if (filtered.length === 0) {
+    grid.innerHTML = '<p class="no-products">No matching collections found. Try another search.</p>';
+    return;
+  }
+
+  filtered.forEach(product => {
+    const originalIndex = products.indexOf(product);
+    const card = document.createElement("article");
+    card.className = "product-card";
+
+    const imageArea = document.createElement("div");
+    imageArea.className = "product-image";
+
+    const img = document.createElement("img");
+    img.src = product.image;
+    img.alt = product.name;
+    img.loading = "lazy";
+    img.onerror = function() {
+      this.style.display = "none";
+      imageArea.style.background = "linear-gradient(145deg,#e7d4c9,#956875)";
+    };
+    imageArea.appendChild(img);
+
+    const info = document.createElement("div");
+    info.className = "product-info";
+
+    const category = document.createElement("div");
+    category.className = "product-category";
+    category.textContent = product.category;
+
+    const name = document.createElement("h3");
+    name.textContent = product.name;
+
+    const bottom = document.createElement("div");
+    bottom.className = "product-bottom";
+
+    const price = document.createElement("span");
+    price.className = "product-price";
+    price.textContent = "Price on enquiry";
+
+    const button = document.createElement("button");
+    button.className = "add-button";
+    button.textContent = "Add to bag +";
+    button.onclick = () => addToCart(originalIndex);
+
+    bottom.append(price, button);
+    info.append(category, name, bottom);
+    card.append(imageArea, info);
+    grid.appendChild(card);
+  });
+}
+
+function setFilter(category, button) {
+  activeFilter = category;
+
+  document.querySelectorAll(".filter-btn").forEach(btn => {
+    btn.classList.remove("active");
+  });
+
+  if (button) {
+    button.classList.add("active");
+  } else {
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      if (btn.textContent.trim() === category ||
+          (category === "Western Wear" && btn.textContent.trim() === "Western")) {
+        btn.classList.add("active");
+      }
+    });
+  }
+
+  renderProducts();
+}
+
+function addToCart(index) {
+  cart.push(products[index]);
+  updateCart();
+  document.getElementById("cartPanel").classList.add("open");
+}
+
+function updateCart() {
+  document.getElementById("bagCount").textContent = cart.length;
+
+  const container = document.getElementById("cartItems");
+  container.innerHTML = "";
+
+  if (cart.length === 0) {
+    container.innerHTML = '<p class="cart-empty">Your selection is empty. Explore our collections!</p>';
+    return;
+  }
+
+  cart.forEach((product, index) => {
+    const row = document.createElement("div");
+    row.className = "cart-item";
+
+    const label = document.createElement("span");
+    label.textContent = product.name + " — " + product.category;
+
+    const remove = document.createElement("button");
+    remove.className = "remove-item";
+    remove.textContent = "Remove";
+    remove.onclick = () => {
+      cart.splice(index, 1);
+      updateCart();
+    };
+
+    row.append(label, remove);
+    container.appendChild(row);
+  });
+}
+
+function toggleCart() {
+  document.getElementById("cartPanel").classList.toggle("open");
+}
+
+function checkout() {
+  if (cart.length === 0) {
+    alert("Please add a collection to your bag first.");
+    return;
+  }
+
+  const items = cart.map((product, index) =>
+    (index + 1) + ". " + product.name + " (" + product.category + ")"
+  ).join("\n");
+
+  const message = "Hello LARA Fashion Boutique! I would like to enquire about:\n\n"
+    + items + "\n\nPlease share the price and availability.";
+
+  window.open(
+    "https://wa.me/919876799431?text=" + encodeURIComponent(message),
+    "_blank"
+  );
+}
+
+function toggleMenu() {
+  document.getElementById("navLinks").classList.toggle("show");
+}
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.getElementById("navLinks").classList.remove("show");
+  });
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+renderProducts();
+</script>
+
+</body>
+</html>
